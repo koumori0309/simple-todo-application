@@ -17,8 +17,12 @@ let tasks = [
 function addTask(title) {
     const task = { isDone: false }
 
+    // const inputElement = document.getElementById('todo-title-filed');
+    // const inputText = inputElement.value;
+    // console.log(inputText);
     // やることのタイトルを設定(このままだと、すべてのタイトルがHello Worldになってしまう！)
-    task.title = "Hello World"
+    // task.title = 'kaeritai';
+    task.title = title;
 
     // 以降は無視して良い
     tasks.push(task);
